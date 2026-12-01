@@ -1,7 +1,9 @@
-const CACHE_NAME = 'mini-word-v1';
+const CACHE_NAME = 'mini-word-v3';
 const CORE_ASSETS = [
   './',
   './index.html',
+  './style.css',
+  './app.js',
   './manifest.json',
   './icon-192.png',
   './icon-512.png',
